@@ -1,0 +1,16 @@
+def divExp(a,b):
+try:
+#assert b >0,'b' should be greater than '0'
+#raise an expectation if b  is 0
+if b == 0:
+  raise ZeroDivision Error ("Division by zero is not allowed")
+#perform the division
+c = a/b
+print("The result of division is :",e)
+
+except Exception as e:
+print(e)
+
+a = int(input('Enter the value of a:'))
+b = int(input('Enter the value of b:'))
+DivExp(a,b)
